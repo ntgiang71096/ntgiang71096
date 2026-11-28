@@ -1,6 +1,6 @@
 ### Hi, I'm Nguyễn Trường Giang (Nguyen Truong Giang)
 
-AI infrastructure engineer at One Mount Group. I work on LLM inference performance (attention kernels, speculative decoding, multimodal serving), lately on AMD Instinct GPUs, and contribute that work to **[SGLang](https://github.com/sgl-project/sglang)**.
+AI engineer at One Mount Group. I train large language models and optimize their inference (attention kernels, speculative decoding, multimodal serving), lately on AMD Instinct GPUs, and contribute that work to **[SGLang](https://github.com/sgl-project/sglang)**.
 
 **Homepage:** [ntgiang71096.github.io](https://ntgiang71096.github.io) · **Google Scholar:** [Truong Giang Nguyen](https://scholar.google.com/citations?user=FWl0ySIAAAAJ)
 
