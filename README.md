@@ -2,7 +2,7 @@
 
 AI engineer at One Mount Group. I train large language models and optimize their inference (attention kernels, speculative decoding, multimodal serving), lately on AMD Instinct GPUs, and contribute that work to **[SGLang](https://github.com/sgl-project/sglang)**.
 
-**Homepage:** [ntgiang71096.github.io](https://ntgiang71096.github.io) · **Google Scholar:** [Truong Giang Nguyen](https://scholar.google.com/citations?user=FWl0ySIAAAAJ)
+**Homepage:** [ntgiang71096.github.io](https://ntgiang71096.github.io) · **LinkedIn:** [Truong Giang Nguyen](https://www.linkedin.com/in/truong-giang-nguyen-4911b6218/) · **Google Scholar:** [Truong Giang Nguyen](https://scholar.google.com/citations?user=FWl0ySIAAAAJ)
 
 #### SGLang contributions
 
